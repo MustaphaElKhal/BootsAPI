@@ -1,0 +1,7 @@
+package com.example.bootsAPI.exceptions;
+
+public class QueryNotSupportedException extends Exception {
+    public QueryNotSupportedException(String message) {
+        super(message);
+    }
+}
